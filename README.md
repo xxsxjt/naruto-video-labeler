@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 # Naruto Mobile Video Analyzer
 
 Offline video-analysis MVP for **Naruto Mobile** practice or replay recordings.
@@ -99,3 +101,11 @@ detections from being treated as ground truth.
 PYTHONPATH=src python3 -m naruto_video_analyzer inspect input.mp4 --output contact.jpg
 PYTHONPATH=src python3 -m naruto_video_analyzer analyze input.mp4 --output report.json
 ```
+
+## Governance & Compliance
+
+- [NOTICE.md](./NOTICE.md) — Original authorship, public references & non-affiliation notice
+- [CONTRIBUTING.md](./CONTRIBUTING.md) — Contribution & bilingual documentation guidelines
+- [SECURITY.md](./SECURITY.md) — Security policy & issue reporting
+- [CHANGELOG.md](./CHANGELOG.md) — Version history
+- [LICENSE](./LICENSE) — GNU AGPLv3
